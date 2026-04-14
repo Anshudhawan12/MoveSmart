@@ -40,6 +40,7 @@ export function Header() {
                       <NavigationMenuLink asChild>
                         <Link
                           href="/how-it-works"
+                          prefetch={false}
                           className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
                         >
                           <div className="flex items-center gap-2 text-sm font-medium leading-none">
@@ -56,6 +57,7 @@ export function Header() {
                       <NavigationMenuLink asChild>
                         <Link
                           href="/pricing"
+                          prefetch={false}
                           className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
                         >
                           <div className="flex items-center gap-2 text-sm font-medium leading-none">
@@ -79,6 +81,7 @@ export function Header() {
                       <NavigationMenuLink asChild>
                         <Link
                           href="/carriers"
+                          prefetch={false}
                           className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
                         >
                           <div className="flex items-center gap-2 text-sm font-medium leading-none">
@@ -95,6 +98,7 @@ export function Header() {
                       <NavigationMenuLink asChild>
                         <Link
                           href="/load-board"
+                          prefetch={false}
                           className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground"
                         >
                           <div className="flex items-center gap-2 text-sm font-medium leading-none">
@@ -146,6 +150,7 @@ export function Header() {
             <nav className="flex flex-col gap-4">
               <Link 
                 href="/how-it-works" 
+                prefetch={false}
                 className="text-lg font-medium"
                 onClick={() => setIsOpen(false)}
               >
@@ -153,6 +158,7 @@ export function Header() {
               </Link>
               <Link 
                 href="/carriers" 
+                prefetch={false}
                 className="text-lg font-medium"
                 onClick={() => setIsOpen(false)}
               >
@@ -160,6 +166,7 @@ export function Header() {
               </Link>
               <Link 
                 href="/load-board" 
+                prefetch={false}
                 className="text-lg font-medium"
                 onClick={() => setIsOpen(false)}
               >
@@ -167,6 +174,7 @@ export function Header() {
               </Link>
               <Link 
                 href="/help" 
+                prefetch={false}
                 className="text-lg font-medium"
                 onClick={() => setIsOpen(false)}
               >
