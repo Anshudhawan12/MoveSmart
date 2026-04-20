@@ -1,0 +1,21 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  typescript: {
+    ignoreBuildErrors: true,
+  },
+  images: {
+    unoptimized: true,
+  },
+  allowedDevOrigins: [
+    '10.30.4.115',
+    '192.168.29.51',
+    'localhost',
+    '127.0.0.1',
+  ],
+  onDemandEntries: {
+    maxInactiveAge: 60 * 1000,
+    pagesBufferLength: 5,
+  },
+}
+
+export default nextConfig
